@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>CF FACEIT — FROSTBITE 2026</title>
+<style>
+:root{--bg:#0b0c0e;--panel:#15171a;--muted:#92979f;--orange:#ff6a1a;--line:#292c31}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f5f5f5;font:15px system-ui,Arial,sans-serif}
+header{padding:22px 18px 18px;background:linear-gradient(130deg,#21130d,#111214 65%);border-bottom:1px solid var(--line)}
+.brand{font-weight:900;letter-spacing:1.5px;font-size:22px}.brand span{color:var(--orange)}
+.season{color:#c5c5c5;font-size:12px;letter-spacing:2px;margin-top:5px}
+main{max-width:720px;margin:auto;padding:16px 14px 90px}
+h2{font-size:17px;margin:22px 0 12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:16px;margin-bottom:12px}
+.profile{display:flex;align-items:center;gap:13px}.avatar{width:52px;height:52px;border-radius:14px;background:#2a1b13;color:var(--orange);display:grid;place-items:center;font-weight:900;font-size:19px}
+.nick{font-weight:800;font-size:17px}.sub{font-size:12px;color:var(--muted);margin-top:3px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:16px}.stat{background:#101215;border-radius:10px;padding:12px 8px}.stat b{display:block;font-size:20px;color:var(--orange)}.stat small{color:var(--muted);font-size:11px}
+button{border:0;background:var(--orange);color:#161616;font-weight:800;border-radius:10px;padding:11px 14px;cursor:pointer}
+.tabs{position:fixed;bottom:0;left:0;right:0;background:#121416;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 4px calc(9px + env(safe-area-inset-bottom));z-index:3}
+.tabs button{background:transparent;color:#aaa;padding:8px 9px;font-size:12px}.tabs button.active{color:var(--orange)}
+.page{display:none}.page.active{display:block}
+.rowline{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.rowline:last-child{border:0}
+.tag{font-size:11px;color:var(--orange);background:#2a1a12;padding:5px 8px;border-radius:7px}
+.muted{color:var(--muted)}.notice{font-size:12px;color:#b8bbc0;line-height:1.5}
+.clanicon{width:38px;height:38px;border-radius:10px;background:#25282d;display:grid;place-items:center;color:var(--orange);font-weight:900}
+</style>
+</head>
+<body>
+<header><div class="brand">CF <span>FACEIT</span></div><div class="season">FROSTBITE 2026 · COMMUNITY SEASON</div></header>
+<main>
+<section id="home" class="page active">
+  <h2>Главная</h2>
+  <div class="card">
+    <div class="profile"><div class="avatar">Z1</div><div><div class="nick">[FORT] z1ro</div><div class="sub">Игрок · Демопрофиль</div></div><span class="tag" style="margin-left:auto">ACTIVE</span></div>
+    <div class="stats"><div class="stat"><b>1000</b><small>ELO</small></div><div class="stat"><b>0</b><small>ПОБЕД</small></div><div class="stat"><b>0</b><small>МАТЧЕЙ</small></div></div>
+  </div>
+  <h2>Сезон FROSTBITE 2026</h2>
+  <div class="card"><div class="rowline"><span>Статус сезона</span><span class="tag">ПОДГОТОВКА</span></div><div class="rowline"><span>Формат</span><b>5 на 5</b></div><div class="rowline"><span>Стартовый ELO</span><b>1000</b></div></div>
+  <p class="notice">Это интерактивный макет. Рейтинг, матчи и кланы пока показаны как пример и не сохраняются на сервере.</p>
+</section>
+<section id="leaderboard" class="page">
+  <h2>Таблица лидеров</h2><div class="card">
+    <div class="rowline"><b>#1　[FORT] z1ro</b><b style="color:var(--orange)">1000 ELO</b></div>
+    <div class="rowline"><span class="muted">#2　Ожидает игроков</span><span class="muted">—</span></div>
+    <div class="rowline"><span class="muted">#3　Ожидает игроков</span><span class="muted">—</span></div>
+  </div>
+</section>
+<section id="matches" class="page">
+  <h2>Матчи</h2><div class="card"><div class="rowline"><b>Матчей пока нет</b><span class="tag">0 ИГР</span></div><p class="notice">После подключения сервера здесь появятся матчи, результаты и изменения ELO.</p></div>
+</section>
+<section id="clans" class="page">
+  <h2>Кланы</h2><div class="card"><div class="profile"><div class="clanicon">+</div><div><b>Создать клан</b><div class="sub">Собери команду до 30 игроков</div></div></div><p class="notice">В полной версии будут лидер, заместители, приглашения, состав и рейтинг кланов.</p><button onclick="alert('Создание кланов появится после подключения сервера.')">Создать клан</button></div>
+</section>
+<section id="profile" class="page">
+  <h2>Мой профиль</h2><div class="card"><div class="profile"><div class="avatar">Z1</div><div><div class="nick">[FORT] z1ro</div><div class="sub">Telegram-профиль пока не подключён</div></div></div><div class="rowline"><span>ELO</span><b>1000</b></div><div class="rowline"><span>Клан</span><b>Не состоит</b></div><div class="rowline"><span>Регистрация</span><b>Демо</b></div></div>
+</section>
+</main>
+<nav class="tabs">
+<button class="active" data-page="home">Главная</button><button data-page="leaderboard">Топ</button><button data-page="matches">Матчи</button><button data-page="clans">Кланы</button><button data-page="profile">Профиль</button>
+</nav>
+<script>
+document.querySelectorAll('.tabs button').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+ document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+ btn.classList.add('active');document.getElementById(btn.dataset.page).classList.add('active');
+}));
+</script>
+</body></html>
